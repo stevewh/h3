@@ -80,11 +80,11 @@
 		"record-search-scope" => "r-all",
 		"record-search-last" => "", //list of rectypes and last selected records - up to 50
 
-		"search-result-style0" => "list",
+		"search-result-style0" => "icons",
 		"search-result-style1" => "icons",
 		"search-result-style2" => "icons",
 		"search-result-style3" => "icons",
-		"results-per-page" => 50,
+		"results-per-page" => 150,
 
 		"scratchpad-bottom" => 0,
 		"scratchpad-right" => 0,
@@ -110,17 +110,17 @@
 		"savedSearchDest" => "",  //last saved search destination (workgroup id)
 //		"defaultSearch" => "tag:Favourites",//was  "sortby:-m after:\"1 week ago\" ",
 		"defaultSearch" => "",//was  "sortby:-m after:\"1 week ago\" ",
-		"searchQueryInBrowser" => "false",
+		"searchQueryInBrowser" => "true",
 
 		"favourites" => "Favourites", // standard spelling for default search
 		"loadRelatedOnSearch" => "true", // by default load related records, can be set in Preferences dialogue
-		"defaultRecentPointerSearch" => "true", // when searching for pointers to records, show recent records by default
-		"defaultMyBookmarksSearch" => "true", // hitting Enter will do a My Bookmarks search
+		"defaultRecentPointerSearch" => "false", // when searching for pointers to records, show recent records by default
+		"defaultMyBookmarksSearch" => "false", // hitting Enter will do a My Bookmarks search
 		"showMyBookmarks" => "true", // turn on/off My Bookmarks heading in the navigation menu
 		"autoSelectRelated" => "false", // autoSelect related records
 		"autoDeselectOtherLevels" => "true", // auto deselct other level before selecting current.
 		"relationship-optional-fields" => "false", //show optional fields for add relationship dialogue
-		"tagging-popup" => "true", // popup a tagging dialogue if record saved without any tags -switch on/off in this popup or preferences
+		"tagging-popup" => "false", // popup a tagging dialogue if record saved without any tags -switch on/off in this popup or preferences
 		"showAggregations" => "false", // show link Aggregations under My Bookmarks and All records in teh search navigation menu
 		"showNavMenuAlways" => "false", // show the navigation menu even when the navigation panel is open
 		"showFavouritesSearch" => "false", // ditto for Favourites search
